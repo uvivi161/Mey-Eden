@@ -1,0 +1,230 @@
+:root {
+    --orange-color: #ffa400;
+    --blue-color: #252d5c;
+    --lightblue-color: #42cbf9;
+}
+
+body {
+    direction: rtl;
+}
+
+header {
+    max-width: 100%;
+    background-color: rgb(239, 238, 238);
+    display: flex;
+}
+
+#logo {
+    width: 140px;
+    justify-content: end;
+    margin-right: 120px;
+}
+
+#img-logo {
+    background-size: contain;
+    object-fit: contain;
+}
+
+#div_header {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+#two_links {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+.top-link {
+    width: 250px;
+    border-radius: 0px 0px 30px 30px;
+    height: 45px;
+    margin-left: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+
+#join-us {
+    background-color: var(--orange-color);
+}
+
+#contact-us {
+    background-color: var(--blue-color);
+    direction: ltr;
+}
+
+#contact-us::after {
+    content: "\f2a0";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    color: #fff;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.links {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#menu {
+    display: flex;
+    align-items: end;
+    margin-top: 30px;
+
+}
+
+.menu-item::after {
+    content: "|";
+    width: 1px;
+    height: 5px;
+    color: var(--orange-color);
+    padding: 8px;
+}
+
+#menu-contact {
+    color: rgb(48, 235, 235);
+}
+
+#menu-contact:hover {
+    color: var(--blue-color);
+}
+
+.menu-item {
+    font-size: 26px;
+    color: var(--blue-color);
+    text-decoration: none;
+    padding: 15px;
+    transition: all 1s;
+}
+
+.menu-item:hover {
+    color: rgb(48, 235, 235);
+}
+
+#menu-list {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+}
+.bottle {
+    color: var(--blue-color);
+    font-size: 15px;
+    list-style: none;
+}
+
+#bottle-menu {
+    position: absolute;
+    display: none;
+    background-color: rgb(239, 238, 238);
+    border-radius: 15px;
+}
+
+#second:hover #bottle-menu{
+    display: block;
+}
+
+#second{
+    z-index: 1000;
+}
+.bottle:hover {
+    color:rgb(48, 235, 235) ;
+}
+
+#mine {
+    color: rgb(48, 235, 235);
+}
+
+@media(max-width: 1409px) {
+    .menu-item {
+        font-size: 20px;
+        padding: 5px;
+    }
+}
+
+@media(max-width: 1186px) {
+    .menu-item {
+        font-size: 17px;
+        padding: 2px;
+    }
+
+    #logo {
+        margin-right: 80px;
+    }
+}
+
+@media(max-width: 1063px) {
+    .menu-item {
+        font-size: 15px;
+        padding: 2px;
+    }
+}
+
+@media(max-width:872px) {
+    .menu-item {
+        display: none;
+    }
+
+    #logo {
+        margin-right: 50px;
+    }
+
+    header {
+        height: 150px;
+    }
+
+    .menu-item {
+        display: none;
+    }
+
+    #two_links {
+        width: 100%;
+        display: block;
+    }
+
+    #contact-us {
+        border-radius: 0px;
+        margin: 0px;
+        height: 73px;
+        width: 100%;
+    }
+
+    #join-us {
+        border-radius: 0px;
+        margin: 0px;
+        height: 73px;
+        width: 100%;
+    }
+
+    #logo {
+        display: block;
+        width: 100%;
+        justify-content: end;
+        margin-right: 100px;
+        height: 146px;
+    }
+
+    #header {
+        height: 146px;
+    }
+
+    #img-logo {
+        display: flex;
+    }
+}
+
+@media(max-width:560px) {
+    #logo {
+        margin-right: 30px;
+    }
+}
+

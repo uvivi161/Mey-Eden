@@ -1,0 +1,153 @@
+:root {
+    --orange-color: #ffa400;
+    --blue-color: #252d5c;
+    --lightblue:#020B8C;
+    --grey-color:#4f4f4f;
+    --lightblue-color:#42cbf9;
+}
+
+body {
+    direction: rtl;
+}
+
+#sidebar{
+    display: flex;
+    flex-direction: column;
+    margin-top: 25px;
+    position: sticky;
+    top: 120px;
+}   
+#sidebar-tytle{
+    background-color: var(--blue-color);
+    color: #fff;
+    font-size: 22px;
+    padding: 15px;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.sidebar-text{
+    border-bottom: 1px solid var(--blue-color);
+}
+.link-tytle{
+    color: var(--blue-color);
+    font-size: 20px;
+    font-weight: 600;
+}
+.sidebar-link{
+    color:var(--grey-color);
+    text-decoration: none;
+    font-size:17px;
+    font-weight: 450;
+}
+.sidebar-link:hover{
+    color: rgb(0, 191, 255);
+}
+
+.blog{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    border: 2px solid var(--blue-color);
+    border-radius: 15px;
+    margin-top: 25px;
+}
+.blog-img{
+    width: 100%;
+    border-radius: 15px;
+}
+.blog-p{
+    padding: 7px;
+}
+.inner-bottom {
+    background-color: var(--blue-color);
+    color: #fff;
+    border-radius: 15px 15px 0px 0px;
+    padding: 10px 30px;
+    font-weight: 800;
+    font-size: 1.25rem;
+}
+.inner-bottom:hover{
+    color: var(--lightblue-color);
+}
+
+@media(max-width:534px){
+    #sidebar-tytle{
+        font-size: 15px;
+    }
+}
+@media(max-width:440px){
+    #sidebar-tytle{
+        font-size:12px;
+    }
+    .sidebar-link{
+        font-size: 14px;
+    }
+
+}
+
+/* נגישות */
+#accessibility {
+    position: fixed;
+    top: 40px;
+    transition: all 1s;
+}
+
+#accessibility-link {
+    justify-content: center;
+    content: "\f368";
+    font-family: "Font Awesome 6 Brands";
+    color: var(--blue-color);
+    font-size: 45px;
+    transition: all 1s;
+}
+#accessibility-div {
+    display: flex;
+    justify-content: start;
+    position: relative;
+}
+#accessibility:hover{
+    background-color: var(--blue-color);
+    border-radius: 15px 0px 0px 15px;
+    width:55x;
+}
+#accessibility:hover #accessibility-link{
+    color: #fff;
+    padding: 10px;
+}
+
+#sticky {
+    background-color: var(--orange-color);
+    border-radius: 0px 10px 10px 0px;
+    padding: 18px 15px;
+    width: 200px;
+    display: flex;
+    align-items: flex-end;
+    position: fixed;
+    top: 180px;
+    transition: all 1s ease;
+}
+
+#sticky-link {
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+    justify-content: center;
+}
+
+#sticky-div {
+    display: flex;
+    justify-content: end;
+    position: relative;
+    transition: all 1s;
+}
+
+#sticky:hover {
+    transform: scaleX(1.2);
+}
+
+@media(max-width:775px) {
+    #sticky {
+        display: none;
+    }
+}

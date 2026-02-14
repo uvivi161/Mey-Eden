@@ -1,0 +1,443 @@
+:root {
+    --orange-color: #ffa400;
+    --blue-color: #252d5c;
+    --lightblue: #020B8C;
+    --lightblue-color:#42cbf9;
+}
+body {
+    direction: rtl;
+}
+
+#picture-text {
+    padding: 50px 100px 100px 100px;
+    display: flex;
+    position: absolute;
+    flex-direction: column;
+}
+
+#picture-img {
+    width: 100%;
+}
+
+h1 {
+    color: var(--lightblue);
+}
+
+#pic-text-child {
+    font-size: 23px;
+}
+
+#backround-text {
+    background-color: var(--color-brown);
+    width: 100%;
+    text-align: center;
+    font-size: 17px;
+    padding: 20px;
+    display: none;
+    font-weight: 500;
+    border: 1px solid var(--blue-color);
+}
+
+#picture-none {
+    width: 100%;
+    display: none;
+}
+
+@media(max-width:1130px) {
+    #pic-text-child {
+        font-size: 20px;
+    }
+}
+
+@media(max-width:987px) {
+    #pic-text-child {
+        font-size: 17px;
+    }
+}
+
+@media(max-width:873px) {
+    #picture-text {
+        padding: 30px 45px 45px 45px;
+    }
+}
+
+@media(max-width:775px) {
+    #picture {
+        display: none;
+    }
+
+    #backround-text {
+        display: block;
+    }
+
+    #picture-none {
+        display: block;
+    }
+
+}
+
+#blocks {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.my-eden-link {
+    text-decoration: none;
+    color: #fff;
+    width: 45%;
+    background-color: var(--blue-color);
+    border-radius: 15px;
+    margin-top: 25px;
+}
+
+.my-eden {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 28px;
+}
+
+.my-eden-tytle {
+    font-size: 45px;
+    padding-top: 15px;
+}
+
+.my-eden-text {
+    padding: 10px;
+    font-size: 30px;
+}
+
+/* רספונסיביות קוביות כחולות */
+@media(max-width:1099px) {
+    .my-eden-tytle {
+        font-size: 40px;
+    }
+
+    .my-eden-text {
+        font-size: 25px;
+    }
+}
+
+@media(max-width:947px) {
+    .my-eden-tytle {
+        font-size: 35px;
+    }
+
+    .my-eden-text {
+        font-size: 20px;
+    }
+}
+
+@media(max-width:795px) {
+    .my-eden-tytle {
+        font-size: 30px;
+        padding-top: 10px;
+    }
+
+    .my-eden-text {
+        font-size: 15px;
+        text-align: center;
+    }
+}
+
+@media(max-width:645px) {
+    .my-eden-tytle {
+        font-size: 40px;
+        text-align: center;
+    }
+}
+
+@media(max-width:607px) {
+    .my-eden-tytle {
+        font-size: 35px;
+        text-align: center;
+    }
+
+    .my-eden-text {
+        text-align: center;
+    }
+
+}
+
+#Know-us {
+    color: var(--blue-color);
+    text-align: center;
+    font-size: 40px;
+    padding: 30px;
+}
+
+#saqure-block {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 50px;
+
+}
+
+.inner {
+    display: flex;
+    border-radius: 30px;
+    border-color: var(--blue-color);
+    border: 1px solid var(--blue-color);
+    flex-direction: column;
+    align-items: center;
+}
+
+.inner-text {
+    text-align: center;
+    padding: 0px 60px;
+    color: var(--blue-color);
+    font-size: 22px;
+}
+
+.inner-title {
+    margin: 20px;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.inner-bottom {
+    background-color: var(--blue-color);
+    color: #fff;
+    border-radius: 15px 15px 0px 0px;
+    padding: 10px 30px;
+    font-weight: 800;
+    font-size: 1.25rem;
+}
+.inner-bottom:hover{
+    color: var(--lightblue-color);
+}
+
+#link-empty-page {
+    background-image: url(../picture/our-buttle.jpg);
+    border-radius: 30px;
+    text-decoration: none;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+#link-coffee-page {
+    background-image: url(../picture/coffee.jpg);
+    border-radius: 30px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    text-decoration: none;
+}
+
+#link-waterBar-page {
+    background-image: url(../picture/water-bar.jpg);
+    border-radius: 30px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    text-decoration: none;
+}
+
+/* רספונסיביות קוביות עם תמונות */
+@media(max-width:1130px) {
+    .inner-text {
+        font-size: 18px;
+        padding: 0px 45px;
+    }
+
+    .inner-title {
+        margin: 15px;
+        font-size: 20px;
+        font-weight: 500;
+    }
+}
+
+@media(max-width:906px) {
+    .inner-text {
+        font-size: 14px;
+        padding: 0px 40px;
+    }
+
+    .inner-title {
+        margin: 12px;
+        font-size: 27px;
+        font-weight: 400;
+    }
+}
+
+@media(max-width:817px) {
+    .inner-text {
+        font-size: 12px;
+        padding: 0px 35px;
+    }
+
+    .inner-title {
+        margin: 10px;
+        font-size: 25px;
+        font-weight: 400;
+    }
+}
+
+@media(max-width:740px) {
+
+    #saqure-block {
+        flex-direction: column;
+        margin: 0px 45px 0px 45px;
+    }
+}
+
+#sticky {
+    background-color: var(--orange-color);
+    border-radius: 0px 10px 10px 0px;
+    padding: 18px 15px;
+    width: 200px;
+    display: flex;
+    align-items: flex-end;
+    position: fixed;
+    top: 180px;
+    transition: all 1s ease;
+}
+
+#sticky-link {
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+    justify-content: center;
+}
+
+#sticky-div {
+    display: flex;
+    justify-content: end;
+    position: relative;
+    transition: all 1s;
+}
+
+#sticky:hover {
+    transform: scaleX(1.2);
+}
+
+@media(max-width:775px) {
+    #sticky {
+        display: none;
+    }
+}
+
+.info-father {
+    margin-bottom: 25px;
+}
+
+#blogs-father:last-child {
+    margin-bottom: 20px;
+}
+
+.info-father {
+    display: flex;
+    border: 2px solid var(--blue-color);
+    border-radius: 15px;
+    background-color: #fff;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.info-child {
+    padding: 10px;
+    text-align: start;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-tytle {
+    padding-top: 20px;
+    font-size: 26px;
+    color: var(--blue-color);
+}
+
+.blog-link {
+    color: #4f4f4f;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.blog-text {
+    color: var(--blue-color);
+    font-size: 20px;
+    padding: 15px;
+}
+
+.blog-img {
+    width: 400px;
+    object-fit: contain;
+    margin: 7px;
+}
+
+.inner-bottom-blog {
+    background-color: var(--blue-color);
+    color: #fff;
+    border-radius: 15px;
+    padding: 10px 30px;
+    font-weight: 800;
+    font-size: 1.25rem;
+    width: 300px;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 25px;
+    transition: 2s all;
+}
+
+.inner-bottom-blog:hover {
+    background-color: var(--orange-color);
+    color: var(--blue-color);
+}
+
+@media(max-width:995px) {
+    .blog-img {
+        width: 300px;
+    }
+}
+
+@media(max-width:775px) {
+    .info-father {
+        margin-top: 40px;
+        flex-direction: column-reverse;
+        box-shadow: 10px 10px 15px #737373;
+    }
+
+    .blog-tytle {
+        font-size: 23px;
+    }
+
+    .blog-img {
+        border-radius: 25px;
+    }
+
+    .info-child {
+        align-items: center;
+    }
+}
+
+/* נגישות */
+#accessibility {
+    position: fixed;
+    top: 40px;
+    transition: all 1s;
+}
+
+#accessibility-link {
+    justify-content: center;
+    content: "\f368";
+    font-family: "Font Awesome 6 Brands";
+    color: var(--blue-color);
+    font-size: 45px;
+    transition: all 1s;
+}
+#accessibility-div {
+    display: flex;
+    justify-content: start;
+    position: relative;
+}
+#accessibility:hover{
+    background-color: var(--blue-color);
+    border-radius: 15px 0px 0px 15px;
+    width:55x;
+}
+#accessibility:hover #accessibility-link{
+    color: #fff;
+    padding: 10px;
+}

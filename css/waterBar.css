@@ -1,0 +1,318 @@
+:root {
+    --color-lightBlue: #77caee;
+    --blue-color: #252d5c;
+}
+body {
+    direction: rtl;
+}
+
+
+#waterBar-img {
+    width: 100%;
+    height: 500px;
+    background-image: url(../picture/header-water_Bar.jpg);
+    display: flex;
+    justify-content: flex-start;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+#waterBar-img-text {
+    margin-top: 25px;
+    margin-right: 30px;
+    font-size: 30px;
+    align-content: center;
+}
+
+#title {
+    font-weight: 400;
+}
+
+#img-none {
+    width: 100%;
+    display: none;
+}
+
+#text-none {
+    background-color: var(--color-lightBlue);
+    width: 100%;
+    text-align: center;
+    font-size: 17px;
+    padding: 20px;
+    display: none;
+}
+
+#title-none {
+    color: #000;
+    font-weight: 300;
+    display: none;
+    border: 1px solid black;
+    text-align: center;
+}
+
+@media(max-width:1404px) {
+    #waterBar-img-text {
+        font-size: 20px;
+    }
+}
+
+
+@media(max-width:964px) {
+    #waterBar-img {
+        background-size: contain;
+    }
+
+    #waterBar-img-text {
+        margin-top: 12px;
+        font-size: 17px;
+    }
+
+    #title {
+        font-weight: 400;
+        font-size: 24px;
+    }
+}
+
+@media(max-width:888px) {
+    #waterBar-img-text {
+        margin-top: 5px;
+        font-size: 17px;
+    }
+}
+
+@media(max-width:775px) {
+    #waterBar-img {
+        display: none;
+    }
+
+    #img-none {
+        display: block;
+    }
+
+    #text-none {
+        display: block;
+    }
+}
+
+@media(max-width:380px) {
+    #text-none {
+        display: none;
+    }
+
+    #title-none {
+        display: block;
+    }
+}
+
+
+/* קוביות עם תמונות */
+#saqure-block {
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row-reverse;
+}
+
+#link-empty-page {
+    background-image: url(../picture/our-buttle.jpg);
+    border-radius: 30px;
+    text-decoration: none;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+#link-coffee-page {
+    background-image: url(../picture/coffee.jpg);
+    border-radius: 30px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    text-decoration: none;
+}
+
+.inner {
+    display: flex;
+    border-radius: 30px;
+    border-color: var(--blue-color);
+    border: 1px solid var(--blue-color);
+    flex-direction: column;
+    align-items: center;
+}
+
+.inner-text {
+    text-align: center;
+    padding: 0px 60px;
+    color: var(--blue-color);
+    font-size: 22px;
+}
+
+.inner-title {
+    margin: 20px;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.inner-bottom {
+    background-color: var(--blue-color);
+    color: #fff;
+    border-radius: 15px 15px 0px 0px;
+    padding: 10px 30px;
+    font-weight: 800;
+    font-size: 1.25rem;
+}
+
+
+/* רספונסיביות קוביות עם תמונות */
+@media(max-width:1130px) {
+    .inner-text {
+        font-size: 18px;
+        padding: 0px 45px;
+    }
+
+    .inner-title {
+        margin: 15px;
+        font-size: 20px;
+        font-weight: 500;
+    }
+}
+
+@media(max-width:906px) {
+    .inner-text {
+        font-size: 14px;
+        padding: 0px 40px;
+    }
+
+    .inner-title {
+        margin: 12px;
+        font-size: 27px;
+        font-weight: 400;
+    }
+}
+
+@media(max-width:817px) {
+    .inner-text {
+        font-size: 12px;
+        padding: 0px 35px;
+    }
+
+    .inner-title {
+        margin: 10px;
+        font-size: 25px;
+        font-weight: 400;
+    }
+}
+
+@media(max-width:740px) {
+
+    #saqure-block {
+        flex-direction: column;
+        margin: 0px 45px 0px 45px;
+    }
+}
+
+
+
+.img-style {
+    background-size: contain;
+    width: 100%;
+    border-radius: 15px 15px 0px 0px;
+    border: 2px solid var(--blue-color);
+}
+.fatherbar{
+    transition: all 1s;
+}
+
+.fatherbar:hover{
+    transform: scale(1.06);
+}
+
+.bottom {
+    background-color: var(--blue-color);
+    width: 100%;
+    color: #fff;
+    padding: 18px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 23px;
+    border-radius: 0px 0px 15px 15px;
+}
+
+.bottom:hover{
+    color: var(--color-lightBlue);
+}
+
+h2{
+    color: var(--blue-color);
+    text-align: center;
+    padding: 40px;
+    font-weight: 700;
+}
+
+#products{
+    margin-top: 50px;
+}
+
+/* נגישות */
+#accessibility {
+    position: fixed;
+    top: 40px;
+    transition: all 2s;
+}
+
+#accessibility-link {
+    justify-content: center;
+    content: "\f368";
+    font-family: "Font Awesome 6 Brands";
+    color: var(--blue-color);
+    font-size: 45px;
+    transition: all 2s;
+}
+#accessibility-div {
+    display: flex;
+    justify-content: start;
+    position: relative;
+}
+#accessibility:hover{
+    background-color: var(--blue-color);
+    border-radius: 15px 0px 0px 15px;
+    width:55x;
+}
+#accessibility:hover #accessibility-link{
+    color: #fff;
+    padding: 10px;
+}
+
+/* נעוץ */
+#sticky {
+    background-color: var(--orange-color);
+    border-radius: 0px 10px 10px 0px;
+    padding: 18px 15px;
+    width: 200px;
+    display: flex;
+    align-items: flex-end;
+    position: fixed;
+    top: 180px;
+    transition: all 1s ease;
+}
+
+#sticky-link {
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+    justify-content: center;
+}
+
+#sticky-div {
+    display: flex;
+    justify-content: end;
+    position: relative;
+    transition: all 1s;
+}
+
+#sticky:hover {
+    transform: scaleX(1.2);
+}
+
+@media(max-width:775px) {
+    #sticky {
+        display: none;
+    }
+}

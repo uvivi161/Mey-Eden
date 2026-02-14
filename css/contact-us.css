@@ -1,0 +1,258 @@
+:root {
+    --color-blue: hsl(231, 43%, 25%);
+    --color-lightBlue: #06A7E0;
+}
+
+body {
+    direction: rtl;
+}
+#header{
+    position: sticky;
+    top: 0px;
+}
+#main-picture {
+    padding: 130px;
+    width: 100%;
+    /* height: 500px; */
+    background-image: url(../picture/main-picture.jpg);
+    display: flex;
+    justify-content: flex-start;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#menu-contact{
+    animation: menu 2s infinite alternate-reverse;
+}
+
+    @keyframes yael{
+        from{
+    transform:scale(0.9);
+        }
+        to{
+       transform:scale(1.1);
+        }
+    }
+    
+h1 {
+    font-weight: 400;
+    padding: 0px 0px 15px;
+}
+.child{
+    margin-top: 20px;
+}
+#text-picture {
+    margin-top: 25px;
+    margin-right: 30px;
+    font-size: 60px;
+    align-content: center;
+    color: #fff;
+}
+#father-phone {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+}
+.title {
+    color: var(--color-blue);
+    font-weight: 600;
+    font-size: 25px;
+}
+
+#phone-icon {
+    width: 55%;
+}
+/* #faher-icons{
+    margin-top: 0px;
+} */
+span {
+    color: var(--color-lightBlue);
+}
+#none{
+        background-color: var(--color-lightBlue);
+        width: 100%;
+        text-align: center;
+        font-size: 17px;
+        padding: 10px;
+        display: none;
+}
+#text{
+    display: block;
+    font-size: 25px;
+}
+/* .row{
+    max-width: 1700px;
+    width: 100%;
+}
+.container{
+margin: 0px;
+width: 100%;
+max-width: 1700px;
+}
+#maim{
+    width: 100%;
+} */
+@media (max-width:1452px) {
+    #main-picture{
+        font-size: 15px;
+        padding: 80px;
+    }
+    #title{
+        font-weight: 200;
+        font-weight: bolder;
+        font-size: 28px;
+    }
+    
+}
+@media(max-width:960px) {
+    #text-picture {
+        background-size: cover;
+
+    }#text{
+        display: none;
+    }
+
+    #title {
+        text-align: start;
+        padding-top: 5px;
+        font-weight: 600;
+        font-size: 30px;
+    }
+}
+
+@media(max-width:822px) {
+    #text-picture {
+        display: none;
+
+    }
+    #main-picture{
+        padding: 120px;
+    }
+    #none{
+        display: block;
+    }
+}
+@media(max-width:500px){
+    #main-picture{
+        padding: 90px;
+    }
+}
+/* עצוב של הטופס */
+.form-line{
+    width: 250px;
+    height: 50px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+#message{
+    width: 250px;
+    height: 100px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+#options{
+    width: 350px;
+    height: 50px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+/* שליחה */
+#submit{
+    background-color: var(--color-blue);
+    border-radius: 10px;
+    color: white;
+    padding: 16px 32px;
+    text-decoration: none;
+    margin: 40px 20px;
+}
+
+#box{
+    margin: 10px;
+    width: 250px;
+    border-radius: 10px;
+}
+@media(max-width:420px)
+{
+    .form-line{
+        width: 180px;
+        height: 50px;
+        margin-top: 20px;
+        border-radius: 10px;
+    }
+}
+@media(max-width:410px)
+{
+    .child{
+      width: 80%;
+    }
+}
+
+
+
+/* נגישות */
+#accessibility {
+    position: fixed;
+    top: 40px;
+    transition: all 2s;
+}
+
+#accessibility-link {
+    justify-content: center;
+    content: "\f368";
+    font-family: "Font Awesome 6 Brands";
+    color: var(--blue-color);
+    font-size: 45px;
+    transition: all 2s;
+}
+#accessibility-div {
+    display: flex;
+    justify-content: start;
+    position: relative;
+}
+#accessibility:hover{
+    background-color: var(--blue-color);
+    border-radius: 15px 0px 0px 15px;
+    width:55x;
+}
+#accessibility:hover #accessibility-link{
+    color: #fff;
+    padding: 10px;
+}
+
+
+
+/* נעוץ */
+#sticky {
+    background-color: var(--orange-color);
+    border-radius: 0px 10px 10px 0px;
+    padding: 18px 15px;
+    width: 200px;
+    display: flex;
+    align-items: flex-end;
+    position: fixed;
+    top: 180px;
+    transition: all 1s ease;
+}
+
+#sticky-link {
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+    justify-content: center;
+}
+
+#sticky-div {
+    display: flex;
+    justify-content: end;
+    position: relative;
+    transition: all 1s;
+}
+
+#sticky:hover {
+    transform: scaleX(1.2);
+}
+
+@media(max-width:775px) {
+    #sticky {
+        display: none;
+    }
+}
